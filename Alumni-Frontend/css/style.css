@@ -1,0 +1,118 @@
+/* ===== FONT ===== */
+body {
+  font-family: 'Satoshi', sans-serif;
+}
+
+/* ===== NAVBAR GRADIENT BIRU GELAP ===== */
+.gradient-bg {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+/* ===== ACTIVE NAV ITEM ===== */
+.active-nav {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: white !important;
+}
+
+/* ===== ANIMASI ===== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ===== LOGIN SPLIT ===== */
+.login-left {
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+  color: white;
+}
+
+/* ===== TOAST ===== */
+#toast-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.toast {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  animation: slideUp 0.25s ease;
+  max-width: 320px;
+}
+
+.toast-success {
+  background: #ecfeff;
+  color: #0c4a6e;
+  border: 1px solid #a5f3fc;
+}
+
+.toast-error {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.toast-info {
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+#alumni-page-numbers button {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  background: #f3f4f6;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+#alumni-page-numbers button:hover {
+  background: #1e40af;
+  color: white;
+}
+
+#alumni-page-numbers button.active {
+  background: #1e3a8a;
+  color: white;
+  font-weight: 600;
+}
+
+#enrichment-table-body tr {
+  transition: all 0.2s ease;
+}
+
+#enrichment-table-body tr:hover {
+  background-color: #f9fafb;
+  transform: scale(1.002);
+}
+
+#verification-list > div {
+  padding: 16px;
+  transition: all 0.2s ease;
+}
+
+#verification-list > div:hover {
+  background: #f9fafb;
+}
+
+/* Badge status */
+.badge-pending {
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
